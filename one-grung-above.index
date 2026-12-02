@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index>
+	<info>
+		<name>One Grung Above</name>
+		<update version="0.0.1">
+			<file name="one-grung-above.index" url="https://raw.githubusercontent.com/Mystezo/auroralegacy-indexes/refs/heads/main/eberron-forge-of-the-artificer.index/one-grung-above.index" />
+		</update>
+	</info>
+	<files>
+		<file name="one-grung-above.xml" url="https://raw.githubusercontent.com/tregolani/elements/refs/heads/EFOTA/supplements/extra-life/one-grung-above.xml" />
+	</files>
+</index>
